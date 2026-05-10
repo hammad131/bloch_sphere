@@ -112,10 +112,10 @@ export default function Page() {
       <div className="mx-auto max-w-7xl">
         <div className="mb-6">
           <h1 className="text-3xl font-bold">Bloch Sphere Visualizer</h1>
-          <p className="mt-2 text-slate-300 max-w-4xl">
+          {/* <p className="mt-2 text-slate-300 max-w-4xl">
             Improved version with amplitude inputs, animated gates, measurement simulation,
             and corrected azimuthal angle measured from <strong>+Y axis</strong>.
-          </p>
+          </p> */}
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-[1.55fr_1fr] gap-6">
